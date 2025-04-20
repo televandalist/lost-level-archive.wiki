@@ -1,4 +1,4 @@
-This page contains a list of updated versions of ROMs that appear in the LLA DATs.
+Lists of updated versions that are yet to be added to the LLA DATs. 
 
 ## Nintendo - Game Boy Advance
 - **Apotris (World) (v4.0.2) Ultimate Remix Soundpack (v1.1) (Aftermarket) (Unl)**
