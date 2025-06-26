@@ -6,8 +6,6 @@ Lists of alternate/updated versions that are yet to be added to the LLA DATs.
   - [v1.1 soundpack](https://www.mediafire.com/file/o6e7evk9qphfxeh/Apotris_Ultimate_Remix_1.1.zip/file)
 
 ## Nintendo - GameCube
-- **SMS - Super Mario Eclipse (v1.0.4) (Eclipse Team)**
-  - [v1.0.5 available](https://gamebanana.com/mods/download/536309#FileInfo_1422948)
 - **SpongeBob SquarePants - Battle for Bikini Bottom - Second Strike (v1.02.1) (aaron5015)**
   - v1.02.6 available
 
