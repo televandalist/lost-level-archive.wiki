@@ -27,8 +27,4 @@ Lists of alternate/updated versions that are yet to be added to the LLA DATs.
 - **God Eater 2 (Japan) (Id) (v1.30) (Srigatan)**
   - [2.0 release by RedArtz](https://retrogametalk.com/repository/psp/god-eater-2-jpn/)
   - the RedArtz version is listed on RA as a supported game, but not yet added.
-- **Shin Megami Tensei - Persona (USA) (Music Restoration) (v2.3.1) (TopCape)**
-  - To add: v2.3.2
-
-
 
