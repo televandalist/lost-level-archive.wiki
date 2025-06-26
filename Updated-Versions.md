@@ -17,10 +17,6 @@ Lists of alternate/updated versions that are yet to be added to the LLA DATs.
 - **Tomb Raider - Unfinished Business (USA) (v1.0) (RetroRaiderJohn)**
   - v1.1 available - visit creator's YouTube channel
 
-## SNK - Neo Geo CD
-- **Shinobi (World) (v1.0) (Aftermarket) (Hoffman)**
-  - [v1.1 available](https://h0ffman.itch.io/shinobi-neogeo)
-
 ## Sony - PlayStation
 - **Cave Story (USA) (Test 5) (Aftermarket) (Unl)**
   - ["Test 6" available](https://github.com/fgsfdsfgs/doukutsupsx/releases)
