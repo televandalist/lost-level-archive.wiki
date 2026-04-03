@@ -4,10 +4,6 @@ Lists of alternate/updated versions that are yet to be added to the LLA DATs.
 - **Resident Evil 2 - Special Edition (v1.0) (Green Ranger)**
   - ["Plus" version available](https://www.dreamcast-talk.com/forum/viewtopic.php?t=15427)
 
-## Sega - Saturn
-- **Tomb Raider - Unfinished Business (USA) (v1.0) (RetroRaiderJohn)**
-  - v1.1 available - visit creator's YouTube channel
-
 ## Sony - PlayStation
 - **Cave Story (USA) (Test 5) (Aftermarket) (Unl)**
   - ["Test 6" available](https://github.com/fgsfdsfgs/doukutsupsx/releases)
