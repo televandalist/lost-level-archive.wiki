@@ -1,14 +1,5 @@
 Lists of alternate/updated versions that are yet to be added to the LLA DATs.
 
-## Nintendo - Game Boy Advance
-- **Apotris (World) (v4.0.2) Ultimate Remix Soundpack (v1.1) (Aftermarket) (Unl)**
-  - [Newer 4.1.0 version](https://akouzoukos.com/apotris/downloads)
-  - [v1.1 soundpack](https://www.mediafire.com/file/o6e7evk9qphfxeh/Apotris_Ultimate_Remix_1.1.zip/file)
-
-## Nintendo - GameCube
-- **SpongeBob SquarePants - Battle for Bikini Bottom - Second Strike (v1.02.1) (aaron5015)**
-  - v1.02.6 available
-
 ## Sega - Dreamcast
 - **Resident Evil 2 - Special Edition (v1.0) (Green Ranger)**
   - ["Plus" version available](https://www.dreamcast-talk.com/forum/viewtopic.php?t=15427)
