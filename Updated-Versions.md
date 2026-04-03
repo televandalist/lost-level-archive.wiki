@@ -7,8 +7,6 @@ Lists of alternate/updated versions that are yet to be added to the LLA DATs.
 ## Sony - PlayStation
 - **Cave Story (USA) (Test 5) (Aftermarket) (Unl)**
   - ["Test 6" available](https://github.com/fgsfdsfgs/doukutsupsx/releases)
-- **Rayman - Kaizoman (v20230719) (Destabilize)**
-  - [Alternate Builds](https://drive.google.com/drive/folders/1kyi_qbncPL2-DiJrXhWY3alQD2Cpdh6A)
 
 ## Sony - PlayStation Portable
 - **God Eater 2 (Japan) (Id) (v1.30) (Srigatan)**
